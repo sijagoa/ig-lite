@@ -1,0 +1,52 @@
+Pasted-Kami-ingin-mengembangkan-aplikasi-mobile-bernama-Lovable-Lite-sebagai-versi-Lite-dari-Instagram--1760403868264_1760403868265.txt
+Kami ingin mengembangkan aplikasi mobile bernama Lovable Lite (sebagai versi "Lite" dari Instagram), dengan target utama: performa cepat, ukuran file kecil, dan efisiensi penggunaan data.
+
+Aplikasi ini harus dibangun menggunakan Flutter dan menargetkan iOS serta Android.
+
+1. Prinsip Utama "Lite"
+Ukuran APK Kecil: Ukuran download awal harus diminimalkan.
+
+Hemat Data: Prioritaskan resolusi gambar yang lebih rendah saat loading awal, dan berikan opsi untuk memuat gambar resolusi tinggi hanya saat diklik.
+
+Memori Rendah: Kurangi caching yang berlebihan dan penggunaan animasi yang berat.
+
+2. Fitur Inti yang Wajib Diimplementasikan
+A. Beranda (Feed & Reels)
+Feed Utama: Harus berupa Infinite Scroll vertikal. Konten mendukung Foto dan Video dengan resolusi yang dioptimalkan (lebih rendah) secara default.
+
+Reels: Tampilan scrolling vertikal penuh layar untuk Reels (video pendek). Video harus autoplay dan mute, tetapi dengan buffering yang sangat efisien untuk menghemat data.
+
+Interaksi: Fitur Like (Love), Komentar, dan Bagikan harus tersedia.
+
+B. Stories (Melihat Diri Sendiri dan Teman)
+Story Bar: Tampilkan Story Bar di bagian atas feed.
+
+Melihat Story Sendiri (Self-View): Ketika pengguna menekan Story mereka sendiri, harus ada fitur untuk melihat jumlah view (tayangan) dan daftar viewer (penonton).
+
+Melihat Story Teman: Ketika menekan Story orang lain, navigasi harus mulus ke Penampil Story dengan Tap Kanan/Kiri untuk navigasi slide.
+
+Catatan Lite: Fitur pembuatan Story (mengambil foto/video) dapat disederhanakan/dihilangkan di tahap awal untuk menjaga fokus pada fitur Melihat dan Konsumsi Konten.
+
+C. Akun & Profil
+Halaman Profil: Tampilkan Foto Profil, Bio, Postingan, Pengikut, dan Mengikuti.
+
+Grid Postingan: Postingan ditampilkan dalam format Grid 3xN yang sederhana.
+
+D. Pencarian (Search)
+Search Bar: Fungsionalitas utama adalah mencari Akun/Username dan Hashtag.
+
+Halaman Explore: Konten eksplorasi dapat ditampilkan dalam format Grid Sederhana (bukan grid tidak beraturan) untuk memprioritaskan kecepatan loading.
+
+E. Interaksi Lanjutan (Pencet Like)
+Detail Liker: Ketika pengguna menekan teks jumlah Like pada sebuah postingan, aplikasi harus menavigasi ke Halaman Daftar Liker. Halaman ini harus memuat daftar pengguna dengan cepat, termasuk tombol Follow/Following yang berfungsi.
+
+3. Persyaratan Teknis Flutter Lite
+Penggunaan Widget Minimal: Hindari widget yang memerlukan banyak rebuild atau animasi 3D yang berat. Utamakan widget standar Material/Cupertino yang ringan.
+
+Optimasi Gambar: Semua gambar harus dimuat dengan resolusi yang paling efisien untuk layar mobile (menggunakan parameter URL API jika tersedia) untuk menghemat bandwidth.
+
+Backend Integration: Gunakan library HTTP Flutter yang efisien untuk koneksi API.
+
+State Management: Gunakan solusi state management yang berfokus pada performa (minimal overhead).
+
+Kesimpulan: Lovable Lite harus menyediakan fitur inti Instagram yang stabil (Feed, Like, Search, Reels, Story View) dengan kinerja yang sangat cepat dan ramah data.
